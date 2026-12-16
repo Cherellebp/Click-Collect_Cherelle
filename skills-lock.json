@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "video-use": {
+      "commit": "43cfc566833548093455c9d4a46bd69913b7e552",
+      "computedHash": "51abac63c2a9189dc482cd9ae2674dd028e7e7a85e2439fc7e524cf553f867fc",
+      "skillPath": "SKILL.md",
+      "source": "browser-use/video-use",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
