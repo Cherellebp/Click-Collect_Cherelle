@@ -143,8 +143,11 @@
      "name": "Millefeuille",
      "price": "5,90 €",
      "description": "",
-     "detail": "",
-     "image": null
+     "detail": "Individuel",
+     "image": null,
+     "sizes": [
+      "Individuel"
+     ]
     },
     {
      "name": "Paris-Brest",
@@ -228,7 +231,10 @@
      "price": "36,00 €",
      "description": "",
      "detail": "6 personnes",
-     "image": null
+     "image": null,
+     "sizes": [
+      "6 personnes"
+     ]
     }
    ]
   },
