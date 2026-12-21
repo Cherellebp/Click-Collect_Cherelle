@@ -10,6 +10,9 @@
 
 **Spec:** `docs/superpowers/specs/2026-12-21-site-vitrine-shopify-design.md`
 
+
+> **Mise à jour 2026-12-21 — source des produits :** la liste des produits, catégories, prix et tailles vient de `data/gamme.json` (relevé du Google Sheets « Gammes, Prix et Marges », marges exclues), et non plus des cartes produits de la maquette. Les produits de la maquette absents de la gamme ne sont pas repris. Catégories : boulangerie, patisserie, viennoiserie, chocolaterie, gouter, snacking, saison (+ collection best-sellers). Grands gâteaux : uniquement « 6 personnes ». Task 1 n'extrait donc de la maquette que les textes et images ; Task 2 lit `data/gamme.json` (`variants[].size` / `variants[].price`) ; le regroupement « — Individuel / 4/6 / 8/10 » de Task 1 est abandonné.
+
 ## Global Constraints
 
 - Langue : français, `locales/fr.default.json` est la locale par défaut.
