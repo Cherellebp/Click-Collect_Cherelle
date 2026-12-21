@@ -1,0 +1,656 @@
+{
+ "source": "Google Sheets « Gammes, Prix et Marges » (onglets Feuille 1 et Fiche pour sylvie), relevé du 2026-12-21. Marges volontairement non reprises.",
+ "categories": [
+  {
+   "id": "boulangerie",
+   "label": "Boulangerie",
+   "description": "Baguettes de tradition, pains spéciaux et pains moulés, façonnés à la main chaque jour.",
+   "products": [
+    {
+     "name": "Baguette tradition",
+     "price": "1,30 €",
+     "description": "Baguette de tradition sur levain liquide et levure.",
+     "detail": "250 g",
+     "image": null
+    },
+    {
+     "name": "Baguette céréales",
+     "price": "1,40 €",
+     "description": "Tournesol, lin jaune, lin brun, quinoa, pavot bleu.",
+     "detail": "250 g",
+     "image": null
+    },
+    {
+     "name": "Baguette Chérelle",
+     "price": "1,40 €",
+     "description": "Baguette sur farine T80, levain liquide et levure.",
+     "detail": "250 g",
+     "image": null
+    },
+    {
+     "name": "Boule T80",
+     "price": "3,50 €",
+     "description": "Pain sur farine T80, levain liquide et levure.",
+     "detail": "500 g",
+     "image": null
+    },
+    {
+     "name": "Pain Versaillais",
+     "price": "3,90 €",
+     "description": "Sur une base de T80, avec de la chapelure de pains invendus pour revaloriser les pertes.",
+     "detail": "500 g",
+     "image": null
+    },
+    {
+     "name": "Pain complet",
+     "price": "3,90 €",
+     "description": "Pain sur farine complète.",
+     "detail": "350 g",
+     "image": null
+    },
+    {
+     "name": "Pain petit épeautre",
+     "price": "5,90 €",
+     "description": "Pain moulé sur farine d'épeautre.",
+     "detail": "350 g",
+     "image": null
+    },
+    {
+     "name": "Pain norvégien",
+     "price": "4,50 €",
+     "description": "Pain moulé aux graines, sur farines de seigle et T80.",
+     "detail": "350 g",
+     "image": null
+    },
+    {
+     "name": "Pain sportif",
+     "price": "16,90 € / kg",
+     "description": "Base tradition, mélange 5 graines, noisettes, abricots secs, graines de courge.",
+     "detail": "À la coupe",
+     "image": null
+    },
+    {
+     "name": "Pain sarrasin cranberries",
+     "price": "16,90 € / kg",
+     "description": "Base tradition, sarrasin et cranberries.",
+     "detail": "À la coupe",
+     "image": null
+    },
+    {
+     "name": "Tourte de seigle",
+     "price": "5,40 €",
+     "description": "Sur farine de seigle.",
+     "detail": "500 g",
+     "image": null
+    },
+    {
+     "name": "Viennoise",
+     "price": "2,30 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Viennoise chocolat",
+     "price": "2,70 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Pain de mie",
+     "price": "5,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Pain de mie complet",
+     "price": "6,40 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "patisserie",
+   "label": "Pâtisserie",
+   "description": "Entremets, tartes, éclairs et grands classiques revisités, assemblés le jour même.",
+   "products": [
+    {
+     "name": "Entremets signature",
+     "price": "6,50 €",
+     "description": "Croustillant choco noisette, biscuit chocolat, crémeux chocolat, insert praliné noisette coulant, mousse chocolat.",
+     "detail": "",
+     "image": "entremet"
+    },
+    {
+     "name": "Opéra",
+     "price": "5,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Baba au rhum",
+     "price": "5,50 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Millefeuille",
+     "price": "5,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Paris-Brest",
+     "price": "6,90 €",
+     "description": "Choux craquelin, crème mousseline praliné noisette du Piémont, éclats de noisettes torréfiées.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Tarte citron basilic",
+     "price": "6,20 €",
+     "description": "Pâte sucrée, crème d'amande citron, crémeux citron basilic, ganache montée citron.",
+     "detail": "",
+     "image": "tarte"
+    },
+    {
+     "name": "Tarte Bourdaloue",
+     "price": "4,50 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Tarte aux pommes",
+     "price": "3,20 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Éclair chocolat",
+     "price": "3,50 €",
+     "description": "Pâte à choux légère, crème pâtissière chocolat Valrhona 72 %, glaçage miroir noir.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Éclair café",
+     "price": "3,50 €",
+     "description": "Pâte à choux légère, crème pâtissière café arabica, glaçage fondant café.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Éclair vanille",
+     "price": "3,50 €",
+     "description": "Pâte à choux légère, crème pâtissière vanille de Madagascar, glaçage fondant blanc.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Flan vanille",
+     "price": "4,50 €",
+     "description": "Flan pâtissier crémeux à la vanille de Madagascar, pâte sucrée dorée.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Flan pistache",
+     "price": "5,50 €",
+     "description": "Flan pâtissier onctueux à la pistache de Sicile, pâte sucrée dorée.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Cake marbré",
+     "price": "11,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Cake citron",
+     "price": "11,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Saint-Honoré",
+     "price": "36,00 €",
+     "description": "",
+     "detail": "6 personnes",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "viennoiserie",
+   "label": "Viennoiserie",
+   "description": "Feuilletages pur beurre AOP, brioches filantes, kouigns caramélisés selon les règles de l'art.",
+   "products": [
+    {
+     "name": "Croissant",
+     "price": "1,70 €",
+     "description": "Feuilletage pur beurre Charentes-Poitou AOP, 27 couches dorées. Croustillant dehors, fondant dedans.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Pain au chocolat",
+     "price": "1,90 €",
+     "description": "Deux barres de chocolat Valrhona 64 % enroulées dans un feuilletage généreux et doré.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Croissant amande",
+     "price": "3,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Pain au chocolat amande",
+     "price": "3,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Pain suisse",
+     "price": "3,20 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Barre gianduja",
+     "price": "3,20 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Kouign-Amann",
+     "price": "3,50 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Chausson aux pommes",
+     "price": "3,50 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Mini viennoiserie",
+     "price": "1,00 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Brioche fleur d'oranger",
+     "price": "8,50 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Brioche chocolat",
+     "price": "10,50 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Brioche praliné rose",
+     "price": "10,50 €",
+     "description": "Brioche tressée, généreusement nappée de praliné rose lyonnais.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Tarte au sucre cannelle",
+     "price": "12,00 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "chocolaterie",
+   "label": "Chocolaterie",
+   "description": "Tablettes, oursons et confiseries élaborés avec de grands crus de chocolat.",
+   "products": [
+    {
+     "name": "Tablette sésame noir yuzu",
+     "price": "10,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Tablette noisette",
+     "price": "10,90 €",
+     "description": "Chocolat grand cru garni de noisettes entières torréfiées. Croquant, intense.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Tablette amande vanille",
+     "price": "10,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Tablette pistache",
+     "price": "10,90 €",
+     "description": "Pistaches de Sicile grillées sur fond de chocolat blanc ivoire.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Tablette pécan érable",
+     "price": "10,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Tablette graines de courge",
+     "price": "10,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Tablette coco passion",
+     "price": "10,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Tablette mendiants",
+     "price": "10,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Tablette non conché",
+     "price": "9,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Oursons noir",
+     "price": "13,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Oursons lait",
+     "price": "13,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Oursons mixte",
+     "price": "13,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Orangettes",
+     "price": "21,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Citronnettes",
+     "price": "21,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "gouter",
+   "label": "Goûter",
+   "description": "Cookies, financiers, brownies et chouquettes : des douceurs pour l'heure du goûter.",
+   "products": [
+    {
+     "name": "Fonkie",
+     "price": "4,50 €",
+     "description": "Le fondant iconique revisité : mi-fondant mi-moelleux, chocolat Valrhona, cœur coulant caramel.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Cookie pécan",
+     "price": "4,20 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Cookie noisette",
+     "price": "4,20 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Cookie chocolat",
+     "price": "4,20 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Financier citron",
+     "price": "3,50 €",
+     "description": "Financier beurre noisette, cœur de curd citron de Menton.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Financier noisette",
+     "price": "3,50 €",
+     "description": "Financier beurre noisette, cœur de praliné noisette fondant.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Financier pistache",
+     "price": "3,50 €",
+     "description": "Financier moelleux garni d'une crème pistache de Sicile.",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Brownie",
+     "price": "4,20 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Pot de chouquettes garnies",
+     "price": "6,50 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Chouquettes",
+     "price": "2,90 €",
+     "description": "",
+     "detail": "100 g",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "snacking",
+   "label": "Snacking",
+   "description": "Pour le déjeuner : sandwichs, quiches et croques.",
+   "products": [
+    {
+     "name": "Jambon comté",
+     "price": "7,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Saumon avocat",
+     "price": "8,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Poulet césar",
+     "price": "8,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Chèvre miel",
+     "price": "8,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Quiche lorraine",
+     "price": "6,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Quiche légumes",
+     "price": "6,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Quiche chèvre épinards",
+     "price": "6,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Croissant au jambon",
+     "price": "6,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Croque-monsieur",
+     "price": "6,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "saison",
+   "label": "Fêtes & saison",
+   "description": "Bûchettes, galettes et douceurs de saison, selon le calendrier.",
+   "products": [
+    {
+     "name": "Bûchette exception vanille",
+     "price": "7,50 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Bûchette signature",
+     "price": "6,50 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Bûchette pistache",
+     "price": "6,50 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Bûchette exotique",
+     "price": "6,50 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Brioche de Noël",
+     "price": "9,50 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Pain d'épices",
+     "price": "13,90 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Galette frangipane",
+     "price": "36,00 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Galette suisse",
+     "price": "36,00 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    },
+    {
+     "name": "Galette aux pommes",
+     "price": "36,00 €",
+     "description": "",
+     "detail": "",
+     "image": null
+    }
+   ]
+  }
+ ]
+}
