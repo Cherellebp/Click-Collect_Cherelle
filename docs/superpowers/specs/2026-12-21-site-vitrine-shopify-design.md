@@ -1,10 +1,10 @@
 # Site vitrine Chérelle sur Shopify — Design
 
-Date : 2026-12-21 · Statut : en attente de validation
+Date : 2026-12-21 · Statut : validé
 
 ## Intention
 
-Chérelle est une boulangerie-pâtisserie artisanale (Neuilly-sur-Seine), fondée par trois
+Chérelle est une boulangerie-pâtisserie artisanale (98 rue de la Paroisse, 78000 Versailles), fondée par trois
 associés (Jules Dutertre, Quentin Motreff, Raphaël Le Clec'h), ouverture prévue en 2027.
 
 On veut un **site vitrine** : le visiteur découvre les produits, le projet et les trois
@@ -94,7 +94,9 @@ e-mail, adresse, horaires, carte Google Maps.
   « Taille ». Collections : une par catégorie + « Best-sellers ».
 - Les 14 images intégrées à la maquette sont extraites et optimisées ; les produits sans
   photo ont un visuel de remplacement sobre jusqu'à l'ajout de vraies photos.
-- Les textes provisoires (citation Le Fooding, téléphone, e-mail) restent modifiables et
+- Coordonnées réelles : 98 rue de la Paroisse, 78000 Versailles · 01 39 50 79 09.
+  Les mentions « au cœur de Paris » de la maquette deviennent « à Versailles ».
+- Les textes provisoires restants (citation Le Fooding, e-mail) restent modifiables et
   sont signalés dans une liste « à remplacer avant la mise en ligne ».
 
 ## Livraison
